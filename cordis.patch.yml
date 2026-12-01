@@ -1,0 +1,9 @@
+# dsh-autostart bundle patch: inserts its one Host row; the browser half rides
+# the same row through `dsh.client`. Change `delaySeconds` here to change the
+# wait between logon and launch.
+- insert:
+    - id: autostart
+      name: dsh-autostart
+      config:
+        taskName: DeepSeek Harness
+        delaySeconds: 30

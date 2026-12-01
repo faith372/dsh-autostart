@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "开机自启",
+    "description": "在设置里加一页「开机自启」：控制 DSH 桌面端是否随 Windows 登录启动，注册为任务计划程序的一条登录任务，延迟秒数可配置。",
+    "detail": "docs/DETAIL.md"
+  }
+}

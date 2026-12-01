@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Logon auto-start",
+    "description": "Adds a Settings page that turns the DSH desktop app's Windows logon auto-start on or off, as a Task Scheduler logon task with a configurable delay.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
